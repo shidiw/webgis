@@ -1,6 +1,6 @@
 # 部署到 GitHub Pages
 
-> 本地仓库已初始化并提交完毕，远程地址已配置为 `https://github.com/shidiw/dunhuang-atlas.git`，分支为 `main`。
+> 本地仓库已初始化并提交完毕，远程地址已配置为 `https://github.com/shidiw/webgis.git`，分支为 `main`。
 > 你只需要：**① 创建仓库 → ② 推送 → ③ 开启 Pages**，共三步。
 
 ---
@@ -10,7 +10,7 @@
 用网页创建（最简单，推荐）：
 
 1. 打开 https://github.com/new
-2. Repository name 填：`dunhuang-atlas`
+2. Repository name 填：`webgis`
 3. Description 可填：`数字敦煌 · 千年石窟的空间重生 —— WebGIS 空间叙事作品`
 4. 选择 **Public**（公开，别人才能看到）
 5. **不要**勾选 "Add a README file"、".gitignore"、"license"（保持空仓库，避免推送冲突）
@@ -18,7 +18,7 @@
 
 > 如果你装了 GitHub CLI（`gh`），也可以一行命令创建并推送：
 > ```bash
-> gh repo create dunhuang-atlas --public --source=. --remote=origin --push
+> gh repo create webgis --public --source=. --remote=origin --push
 > ```
 > 用 gh 的话，第 2 步可跳过，直接做第 3 步。
 
@@ -44,7 +44,7 @@ git push -u origin main
 
 ## 第 3 步：开启 GitHub Pages
 
-推送后，进入仓库页面 https://github.com/shidiw/dunhuang-atlas ，点顶部 **Settings** → 左侧 **Pages**：
+推送后，进入仓库页面 https://github.com/shidiw/webgis ，点顶部 **Settings** → 左侧 **Pages**：
 
 1. Build and deployment → Source 选择 **GitHub Actions**
 2. 选中后，仓库会自动触发 `.github/workflows/deploy.yml` 工作流（**不需要**再手动点什么）
@@ -57,7 +57,7 @@ git push -u origin main
 部署成功后，网站地址是：
 
 ```
-https://shidiw.github.io/dunhuang-atlas/
+https://shidiw.github.io/webgis/
 ```
 
 把这个链接发给任何人，都能看到完整作品。
@@ -87,7 +87,7 @@ GitHub Actions 会自动重新构建并部署，几分钟后网站自动更新�
 确认第 3 步 Source 选的是 **GitHub Actions**，且 Actions 里最后一次部署是成功的绿色对勾。刚推送后需要等 1-3 分钟。
 
 **Q：图片不显示？**
-本项目已做资源路径相对化处理（构建后脚本），在 `dunhuang-atlas` 子路径下能正确加载，无需额外配置。
+本项目已做资源路径相对化处理（构建后脚本），在 `webgis` 子路径下能正确加载，无需额外配置。
 
 **Q：导航/登录功能？**
 GitHub Pages 只能托管静态文件，没有后端。本项目内置了静态数据适配器：所有数据展示、月份/年份筛选、空间分析、路线规划、登录演示都能正常用；只有「真实天地图导航」会降级为路网示意路线（没有后端代理天地图 Key）。这是静态站点的固有限制。

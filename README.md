@@ -198,6 +198,7 @@ node server/index.js
 自学编程基础与前端工程，能读懂代码、检索资料并独立改错；把地理空间问题变成可交互、可探索、好看的作品，是这个项目最想证明的事。
 
 - 📧 m13506285915@163.com
-- 🔗 GitHub: [待补充]
+- 🔗 GitHub: [shidiw/webgis](https://github.com/shidiw/webgis)
+- 🌐 在线演示: [https://shidiw.github.io/webgis/](https://shidiw.github.io/webgis/)（开启 Pages 后可用）
 
 > 本项目为求职展示用途；实景图片来自 Unsplash / 网络公开素材，主题数据为教学示例；三维场景、点云、空间算法、空间分析、瓦片地图与前后端联动均为真实实现。
