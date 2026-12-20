@@ -7,3 +7,8 @@ dist/
 .vscode/
 server/node_modules/
 server/.tianditu.tk
+# 本地浏览器截图/自动化临时目录，不属于项目源码
+.edge-shot/
+.edge-tmp/
+.edge-tmp2/
+.edge-tmp-nav/
