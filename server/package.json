@@ -1,0 +1,14 @@
+{
+  "name": "geoinsight-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "GeoInsight 空间数据 API（Node.js + Express + PostgreSQL/PostGIS）",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
